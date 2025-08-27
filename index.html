@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio Seca Barriga - Transforme seu corpo em 30 dias</title>
+    <!-- Inclui a fonte Inter do Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Inclui o CDN do Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root {
+            --purple-main: #6c47ff;
+            --yellow-accent: #facc15;
+            --red-alert: #ef4444;
+            --green-bonus: #22c55e;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #000;
+            color: #fff;
+        }
+        .btn-primary {
+            background: var(--red-alert);
+            box-shadow: 0 4px 15px rgba(239, 68, 68, 0.4);
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(239, 68, 68, 0.6);
+        }
+        .bg-gradient-top {
+            background: linear-gradient(180deg, var(--red-alert) 0%, rgba(239, 68, 68, 0.2) 100%);
+        }
+        .bg-hero-pattern {
+            /* Fundo principal com cor sólida para um visual mais limpo */
+            background-color: #1a1a1a;
+        }
+        .testimonial-card {
+            background-color: #1a1a1a;
+            border: 1px solid #333;
+        }
+        .testimonial-image-container {
+            position: relative;
+            overflow: hidden;
+        }
+        .testimonial-image {
+            transition: transform 0.3s ease;
+        }
+        .testimonial-image:hover {
+            transform: scale(1.05);
+        }
+        .shadow-custom {
+            box-shadow: 0 10px 30px rgba(255, 255, 255, 0.05);
+        }
+        .border-yellow {
+            border: 4px solid var(--yellow-accent);
+        }
+        .list-icon {
+            color: var(--yellow-accent);
+        }
+        /* Estilos para o FAQ */
+        .faq-question {
+            cursor: pointer;
+            transition: all 0.3s ease;
+            background-color: #2a2a2a;
+        }
+        .faq-question:hover {
+            background-color: #3a3a3a;
+        }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+            background-color: #2a2a2a;
+            padding-left: 1.5rem; /* ml-6 */
+            padding-right: 1.5rem; /* mr-6 */
+        }
+        .faq-answer.show {
+            max-height: 500px; /* Um valor alto para garantir que o conteúdo caiba */
+            transition: max-height 0.5s ease-in;
+            padding-top: 1rem;
+            padding-bottom: 1rem;
+        }
+        /* Estilos para os bônus */
+        .bonus-box {
+            background-color: #1a1a1a;
+        }
+        .bonus-box img {
+            transition: transform 0.3s ease;
+        }
+        .bonus-box:hover img {
+            transform: translateY(-5px);
+        }
+        .list-check {
+            color: var(--green-bonus);
+        }
+        /* Container para o vídeo responsivo */
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 aspect ratio */
+            height: 0;
+            overflow: hidden;
+            border-radius: 0.75rem; /* rounded-xl */
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25); /* shadow-2xl */
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+<body class="bg-black text-gray-100">
+
+    <!-- Seção Principal (Hero) -->
+    <section class="bg-hero-pattern py-20 md:py-32 text-center text-white px-4">
+        <div class="container mx-auto max-w-4xl">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-4 leading-tight">
+                <span class="bg-yellow-400 text-black px-2 py-1 rounded-md shadow-lg">DESAFIO</span><br>SECA BARRIGA
+            </h1>
+            <div class="my-8">
+                <!-- Vídeo no lugar da imagem de destaque -->
+                <div class="video-container max-w-2xl mx-auto">
+                    <iframe
+                        src="https://www.youtube.com/embed/8Vof2MNT2GE"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen
+                    ></iframe>
+                </div>
+            </div>
+            <h2 class="text-3xl md:text-5xl font-extrabold mb-4 leading-snug">30 dias. Isso é tudo o que você precisa para transformar o seu corpo com o <span class="text-red-500">DESAFIO SECA BARRIGA</span></h2>
+            <p class="text-xl md:text-2xl mb-6 font-medium">Mais autoestima, energia e confiança<br>Menos gordura, inchaço e desânimo</p>
+            <a href="https://pay.kiwify.com.br/h3d9Syl?afid=hjqolVtn" target="_blank" class="btn-primary inline-block text-white font-bold py-4 px-10 rounded-full text-lg md:text-xl uppercase tracking-wide">QUERO SECAR A BARRIGA!</a>
+        </div>
+    </section>
+
+    <!-- Seção de Alerta e Público-alvo com destaque -->
+    <section class="py-16 bg-gray-900 px-4">
+        <div class="container mx-auto max-w-4xl text-center">
+            <div class="bg-yellow-500 text-gray-900 p-8 md:p-12 rounded-lg shadow-2xl border-yellow">
+                <div class="flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-8">
+                    <div class="text-4xl">⚠️</div>
+                    <div>
+                        <h2 class="text-2xl md:text-4xl font-extrabold mb-4 uppercase">ATENÇÃO! ESTE DESAFIO NÃO É PARA QUALQUER PESSOA.</h2>
+                        <p class="text-lg md:text-xl font-bold">Apenas para mulheres que...</p>
+                    </div>
+                </div>
+                <ul class="space-y-4 text-left text-base md:text-lg text-gray-800 mt-8 max-w-2xl mx-auto">
+                    <li class="flex items-center"><span class="list-icon mr-3 text-2xl">✓</span>Se recusam a viver desconfortável com o corpo e a saúde.</li>
+                    <li class="flex items-center"><span class="list-icon mr-3 text-2xl">✓</span>Não aceitam se esconder em roupas largas ou evitar o espelho.</li>
+                    <li class="flex items-center"><span class="list-icon mr-3 text-2xl">✓</span>Que mesmo sem tempo ou “genética fácil”, sabem que merecem um corpo leve, bonito e saudável.</li>
+                    <li class="flex items-center"><span class="list-icon mr-3 text-2xl">✓</span>Que querem se sentir orgulhosas por conquistar resultados reais sem abrir mão do prazer de viver.</li>
+                </ul>
+            </div>
+            <p class="text-lg md:text-xl font-medium mt-8">É um caminho sem volta. Se tem certeza que é isso que você quer, continue e dê o próximo passo...</p>
+        </div>
+    </section>
+
+    <!-- Seção da Promessa -->
+    <section class="py-16 px-4">
+        <div class="container mx-auto max-w-4xl text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">VOCÊ PROMETEU</h2>
+            <p class="text-xl md:text-2xl font-semibold mb-8">que este ano seria diferente, lembra?</p>
+            <p class="text-lg md:text-xl text-gray-300 mb-4">Mas olha só pra sua alimentação, sua disposição, suas roupas apertadas...<br>Você se deixou pra depois, de novo!</p>
+            <p class="text-lg md:text-xl text-gray-300 mb-6">Pra piorar: já tá quase aceitando a ideia de viver desconfortável com o corpo, escondendo quem você é de verdade.</p>
+            <p class="text-xl md:text-2xl font-bold text-red-500 mb-8">Se continuar assim, como você vai estar daqui a 1, 2 ou 5 anos?</p>
+            <p class="text-lg md:text-xl text-gray-300 mb-12">Será que vai suportar o peso do arrependimento por não ter começado quando ainda tinha energia e saúde pra mudar?</p>
+            <p class="text-lg md:text-xl font-semibold">Você acredita que está no controle…<br>Mas vive presa num ciclo invisível que te faz <strong class="text-purple-400">tentar</strong> de novo, toda vez, sem chegar lá.</p>
+            <p class="text-lg md:text-xl text-gray-300 my-6">Não precisa de correntes ou cadeados. Basta lotar a cabeça de insegurança, culpa por comer, comparação com outras mulheres e o peso da balança.</p>
+            <p class="text-lg md:text-xl font-semibold">Já parou pra pensar que talvez isso não seja só azar ou falta de força de vontade?<br>Mas que o padrão que você vive foi feito exatamente pra te deixar assim?</p>
+            <ul class="text-lg md:text-xl text-gray-300 mt-6 space-y-2">
+                <li>Te faz duvidar de si e depender de milagres</li>
+                <li>Lucra com sua insegurança todos os dias</li>
+                <li>Faz você viver o mesmo roteiro: tenta, tropeça, se cobra — e recomeça.</li>
+            </ul>
+            <p class="text-lg md:text-xl font-medium mt-6">E funciona. Funciona tão bem que você acredita que está decidindo sozinha…<br>Mas a real é: não está.</p>
+            <a href="https://pay.kiwify.com.br/h3d9Syl?afid=hjqolVtn" target="_blank" class="btn-primary inline-block text-white font-bold py-4 px-10 rounded-full text-lg md:text-xl uppercase tracking-wide mt-12">EU QUERO SAIR DA PRISÃO!</a>
+        </div>
+    </section>
+
+    <!-- Seção de Renúncia com destaque de GIF -->
+    <section class="py-16 bg-gray-900 px-4">
+        <div class="container mx-auto max-w-4xl text-center">
+            <h2 class="text-4xl md:text-5xl font-extrabold text-purple-400 mb-4">RENÚNCIAS!</h2>
+            <p class="text-xl md:text-2xl font-bold text-gray-300 mb-8">Foi o que centenas fizeram.<br>Elas deixaram tudo isso pra trás<br>e decidiram cuidar delas mesmas.</p>
+            <!-- GIF da mentora Anna Rosa -->
+            <img src="https://comunidademyshape.com/wp-content/uploads/2025/07/gif-anna-rosa.gif" alt="[GIF animado de Anna Rosa mostrando resultados]" class="mx-auto rounded-xl shadow-2xl mb-8">
+            <p class="text-xl md:text-2xl font-semibold mt-8 mb-6">Não é só dieta e treino.<br>É acompanhamento profissional, apoio de mulheres como você e o caminho certo pra secar, definir e se orgulhar do espelho participando do desafio <strong class="text-purple-400">Seca Barriga.</strong></p>
+            <a href="https://pay.kiwify.com.br/h3d9Syl?afid=hjqolVtn" target="_blank" class="btn-primary inline-block text-white font-bold py-4 px-10 rounded-full text-lg md:text-xl uppercase tracking-wide mt-8">SIM! ESTOU PREPARADA.</a>
+        </div>
+    </section>
+
+    <!-- Seção de Aviso Importante -->
+    <section class="py-16 px-4">
+        <div class="container mx-auto max-w-4xl text-center">
+            <div class="bg-gray-800 p-8 md:p-12 rounded-lg shadow-2xl border-4 border-red-500">
+                <h2 class="text-2xl md:text-3xl font-bold text-red-500 mb-6 uppercase">ANTES DE CONTINUAR, LEIA COM ATENÇÃO</h2>
+                <p class="text-lg md:text-xl text-gray-300 max-w-3xl mx-auto mb-4">O <strong>Desafio Seca Barriga</strong> não é pra quem vive atrás de <strong>promessas milagrosas</strong> ou jogando dinheiro fora com <strong>produtos que não entregam nada além de frustração.</strong></p>
+                <p class="text-lg md:text-xl text-gray-300 max-w-3xl mx-auto mb-4">É pra mulher que já entendeu que <strong>ninguém vai fazer por ela</strong> — e que pra ter um <strong>corpo mais leve, definido e se sentir cheia de disposição</strong>, precisa parar de adiar.</p>
+                <p class="text-lg md:text-xl text-gray-300 max-w-3xl mx-auto mb-4">Não é sobre prazer momentâneo, é sobre <strong>se olhar no espelho daqui a algumas semanas e ter orgulho do que conquistou.</strong></p>
+                <p class="text-lg md:text-xl text-gray-300 max-w-3xl mx-auto mb-8">É sobre <strong>vestir aquela roupa esquecida no armário e se sentir mais viva do que nunca.</strong></p>
+                <p class="text-lg md:text-xl font-semibold text-gray-300 max-w-3xl mx-auto mb-4">Se isso faz seu coração bater mais forte, talvez você esteja pronta pra dar esse passo com a gente.</p>
+                <p class="text-lg md:text-xl font-semibold text-gray-300 max-w-3xl mx-auto">Mas, se ainda prefere inventar desculpas e continuar gastando com soluções que só alimentam sua ansiedade...<br>Tudo bem, feche essa página por agora... quem sabe em outro momento você esteja pronta.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Conteúdo e Benefícios -->
+    <section class="py-16 bg-gray-900 px-4">
+        <div class="container mx-auto max-w-4xl text-center">
+            <p class="text-2xl md:text-3xl font-semibold mb-4 text-purple-400">O Desafio Seca Barriga não é só mais um protocolo de dieta ou treino!</p>
+            <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-6">É UM PROCESSO PROFUNDO DE RENOVAÇÃO</h2>
+            <p class="text-xl md:text-2xl font-bold text-gray-300 mb-8">É um método testado, com acompanhamento profissional da<br><strong>Dra. Anna Rosa</strong> e sua equipe, que entende o que realmente funciona para o seu corpo.</p>
+            <p class="text-lg md:text-xl text-gray-300 mb-12">Em 30 dias, você vai sentir na pele a diferença:<br>Mais leveza, mais definição, mais confiança pra se olhar no espelho e se orgulhar.</p>
+
+            <!-- Depoimentos com imagens reais -->
+            <h3 class="text-3xl md:text-4xl font-bold mb-8">Veja quem já viveu essa mudança<br>com o Desafio Seca Barriga:</h3>
+            <div class="flex overflow-x-auto space-x-4 pb-4 px-2">
+                <div class="flex-shrink-0 testimonial-image-container w-64 rounded-xl overflow-hidden shadow-2xl">
+                    <img src="https://comunidademyshape.com/wp-content/uploads/2025/07/1.png.webp" alt="[Imagem de depoimento 1]" class="w-full testimonial-image">
+                </div>
+                <div class="flex-shrink-0 testimonial-image-container w-64 rounded-xl overflow-hidden shadow-2xl">
+                    <img src="https://comunidademyshape.com/wp-content/uploads/2025/07/2.png" alt="[Imagem de depoimento 2]" class="w-full testimonial-image">
+                </div>
+                <div class="flex-shrink-0 testimonial-image-container w-64 rounded-xl overflow-hidden shadow-2xl">
+                    <img src="https://comunidademyshape.com/wp-content/uploads/2025/07/3.png" alt="[Imagem de depoimento 3]" class="w-full testimonial-image">
+                </div>
+                <div class="flex-shrink-0 testimonial-image-container w-64 rounded-xl overflow-hidden shadow-2xl">
+                    <img src="https://comunidademyshape.com/wp-content/uploads/2025/07/4.png" alt="[Imagem de depoimento 4]" class="w-full testimonial-image" onerror="this.src='https://placehold.co/400x400/fff/3b82f6?text=Foto+4'">
+                </div>
+            </div>
+
+            <!-- Benefícios -->
+            <div class="mt-16">
+                <h3 class="text-3xl md:text-4xl font-bold mb-8">30 dias para conquistar o corpo<br>e a confiança que você merece.</h3>
+                <p class="text-2xl md:text-3xl font-bold text-red-500 mb-8">E todo mundo vai notar<br>a diferença!</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8 text-left">
+                    <div class="flex items-start bg-gray-800 p-6 rounded-lg shadow-sm">
+                        <span class="list-icon text-3xl mr-4">✓</span>
+                        <p class="text-lg font-medium">Corpo mais leve, definido e desinflamado, com menos inchaço e gordura.</p>
+                    </div>
+                    <div class="flex items-start bg-gray-800 p-6 rounded-lg shadow-sm">
+                        <span class="list-icon text-3xl mr-4">✓</span>
+                        <p class="text-lg font-medium">Mais disposição e energia pra viver sem o peso do cansaço.</p>
+                    </div>
+                    <div class="flex items-start bg-gray-800 p-6 rounded-lg shadow-sm">
+                        <span class="list-icon text-3xl mr-4">✓</span>
+                        <p class="text-lg font-medium">Relação equilibrada com a comida, sem culpa.</p>
+                    </div>
+                    <div class="flex items-start bg-gray-800 p-6 rounded-lg shadow-sm">
+                        <span class="list-icon text-3xl mr-4">✓</span>
+                        <p class="text-lg font-medium">Chega de efeito sanfona — é uma virada real na sua vida.</p>
+                    </div>
+                    <div class="flex items-start bg-gray-800 p-6 rounded-lg shadow-sm">
+                        <span class="list-icon text-3xl mr-4">✓</span>
+                        <p class="text-lg font-medium">Confiança pra se orgulhar do que vê no espelho.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Acesso com ícones -->
+    <section class="py-16 px-4">
+        <div class="container mx-auto max-w-4xl text-center">
+            <h3 class="text-3xl md:text-4xl font-bold mb-8">Garantindo sua vaga hoje<br>você terá acesso a tudo isso...</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="p-6 bg-gray-800 rounded-xl shadow-custom flex flex-col items-center">
+                    <div class="text-5xl mb-4 text-red-500">🧑‍🤝🧑</div>
+                    <p class="text-lg font-bold">30 dias de acompanhamento nutricional e suporte via WhatsApp.</p>
+                </div>
+                <div class="p-6 bg-gray-800 rounded-xl shadow-custom flex flex-col items-center">
+                    <div class="text-5xl mb-4 text-red-500">🥗</div>
+                    <p class="text-lg font-bold">Protocolo alimentar</p>
+                    <p class="text-sm mt-2 text-gray-400">Um plano alimentar estratégico para potencializar seus resultados.</p>
+                </div>
+                <div class="p-6 bg-gray-800 rounded-xl shadow-custom flex flex-col items-center">
+                    <div class="text-5xl mb-4 text-red-500">🍎</div>
+                    <p class="text-lg font-bold">Preparação dos Alimentos</p>
+                    <p class="text-sm mt-2 text-gray-400">Técnicas e dicas para facilitar a sua alimentação no dia a dia.</p>
+                </div>
+                <div class="p-6 bg-gray-800 rounded-xl shadow-custom flex flex-col items-center">
+                    <div class="text-5xl mb-4 text-red-500">🏋️‍♀️</div>
+                    <p class="text-lg font-bold">Treino na academia ou em casa</p>
+                    <p class="text-sm mt-2 text-gray-400">Foco em baixar o % de gordura e aumentar a definição corporal.</p>
+                </div>
+                <div class="p-6 bg-gray-800 rounded-xl shadow-custom flex flex-col items-center">
+                    <div class="text-5xl mb-4 text-red-500">💊</div>
+                    <p class="text-lg font-bold">Lista de Suplementação</p>
+                    <p class="text-sm mt-2 text-gray-400">Uso inteligente de suplementos para aumentar seu desempenho e saúde.</p>
+                </div>
+                <div class="p-6 bg-gray-800 rounded-xl shadow-custom flex flex-col items-center">
+                    <div class="text-5xl mb-4 text-red-500">📝</div>
+                    <p class="text-lg font-bold">Organização e Planejamento na Dieta</p>
+                    <p class="text-sm mt-2 text-gray-400">Métodos para manter a constância e evitar deslizes.</p>
+                </div>
+                <div class="p-6 bg-gray-800 rounded-xl shadow-custom flex flex-col items-center">
+                    <div class="text-5xl mb-4 text-red-500">🧠</div>
+                    <p class="text-lg font-bold">Saúde Intestinal</p>
+                    <p class="text-sm mt-2 text-gray-400">Foco na digestão e absorção de nutrientes para um corpo equilibrado.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Plataforma Premium e Bônus -->
+    <section class="py-16 bg-gray-900 px-4">
+        <div class="container mx-auto max-w-4xl text-center">
+            <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-8">PLATAFORMA <span class="text-yellow-400">PREMIUM</span></h2>
+            <div class="flex flex-col md:flex-row items-center justify-center space-y-8 md:space-y-0 md:space-x-8">
+                <!-- Imagens reais da plataforma, agora com a nova URL -->
+                <img src="https://comunidademyshape.com/wp-content/uploads/2025/07/MOCKUP-SITE-INSTITUCIONAL-RECIFE-CARNES-e1752108069380-1024x479.png" alt="[Imagem da plataforma em um celular]" class="w-full md:w-3/5 h-auto rounded-lg shadow-2xl">
+            </div>
+
+            <h3 class="text-3xl md:text-4xl font-extrabold text-white mt-16 mb-8">
+                Além disso, ganhará <span class="text-red-500">7 super bônus</span><br>para potencializar e acelerar a sua transformação...
+            </h3>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
+                <!-- Bônus 1: Protocolo Desinflama -->
+                <div class="bonus-box p-6 rounded-lg shadow-lg flex flex-col items-center text-center">
+                    <img src="https://comunidademyshape.com/wp-content/uploads/2025/07/PROTOCOLO-DESINFLAMA-e1752117081484-751x1024.png" alt="[Capa do bônus Protocolo Desinflama]" class="w-full h-auto rounded-md mb-4">
+                </div>
+                <!-- Bônus 2: Protocolo Lipo Natural -->
+                <div class="bonus-box p-6 rounded-lg shadow-lg flex flex-col items-center text-center">
+                    <img src="https://comunidademyshape.com/wp-content/uploads/2025/07/PROTOCOLO-DESINFLAMA-1-e1752115596648-741x1024.png" alt="[Capa do bônus Protocolo Lipo Natural]" class="w-full h-auto rounded-md mb-4">
+                </div>
+                <!-- Bônus 3: Celulite Nunca Mais -->
+                <div class="bonus-box p-6 rounded-lg shadow-lg flex flex-col items-center text-center">
+                    <img src="https://comunidademyshape.com/wp-content/uploads/2025/07/Protocolo-Celulite-Nunca-Mais.pdf-e1752116820601-745x1024.png" alt="[Capa do bônus Celulite Nunca Mais]" class="w-full h-auto rounded-md mb-4">
+                </div>
+                <!-- Bônus 4: 200 Receitas Irresistíveis -->
+                <div class="bonus-box p-6 rounded-lg shadow-lg flex flex-col items-center text-center">
+                    <img src="https://comunidademyshape.com/wp-content/uploads/2025/07/200-receitas-irresistiveis-e1752147076330-733x1024.png" alt="[Capa do bônus 200 Receitas Irresistíveis]" class="w-full h-auto rounded-md mb-4">
+                </div>
+                <!-- Bônus 5: Protocolo Shape Mewtwo -->
+                <div class="bonus-box p-6 rounded-lg shadow-lg flex flex-col items-center text-center">
+                    <img src="https://comunidademyshape.com/wp-content/uploads/2025/07/Protocolo-Shape-Mewtwo-e1752147172454-739x1024.png" alt="[Capa do bônus Protocolo Shape Mewtwo]" class="w-full h-auto rounded-md mb-4">
+                </div>
+                <!-- Bônus 6: Grupo VIP -->
+                <div class="bonus-box p-6 rounded-lg shadow-lg flex flex-col items-center text-center">
+                    <img src="https://comunidademyshape.com/wp-content/uploads/2025/07/grupo-vip-e1752148549270-624x1024.png" alt="[Capa do bônus Grupo VIP]" class="w-full h-auto rounded-md mb-4">
+                </div>
+                <!-- Bônus 7: Suporte Especializado -->
+                <div class="bonus-box p-6 rounded-lg shadow-lg flex flex-col items-center text-center">
+                    <img src="https://cdn.prod.website-files.com/64ce91383031d34ffe3ee618/65a0fda038317a3f37df0109_suporte-remoto.jpg" alt="[Capa do bônus Suporte Especializado]" class="w-full h-auto rounded-md mb-4">
+                </div>
+            </div>
+
+            <div class="bg-gray-800 p-8 rounded-lg shadow-lg mt-12">
+                <ul class="space-y-4 text-left text-lg md:text-xl font-semibold">
+                    <li class="flex items-start"><span class="list-check mr-3 text-2xl">✓</span>30 dias de acompanhamento nutricional + 30 de bônus</li>
+                    <li class="flex items-start"><span class="list-check mr-3 text-2xl">✓</span>Acesso ao Protocolo alimentar</li>
+                    <li class="flex items-start"><span class="list-check mr-3 text-2xl">✓</span>Acesso aos Treinos na academia ou em casa</li>
+                    <li class="flex items-start"><span class="list-check mr-3 text-2xl">✓</span>Acesso a Lista de Suplementação</li>
+                    <li class="flex items-start"><span class="list-check mr-3 text-2xl">✓</span>Acesso ao Aplicativo para IOS ou android</li>
+                    <li class="flex items-start"><span class="list-check mr-3 text-2xl">✓</span>Acesso à plataforma Premium</li>
+                    <li class="flex items-start"><span class="list-check mr-3 text-2xl">✓</span>Bônus #1: Protocolo Desinflama</li>
+                    <li class="flex items-start"><span class="list-check mr-3 text-2xl">✓</span>Bônus #2: Protocolo Lipo Natural</li>
+                    <li class="flex items-start"><span class="list-check mr-3 text-2xl">✓</span>Bônus #3: Celulite Nunca Mais</li>
+                    <li class="flex items-start"><span class="list-check mr-3 text-2xl">✓</span>Bônus #4: Protocolo Shape Mewtwo</li>
+                    <li class="flex items-start"><span class="list-check mr-3 text-2xl">✓</span>Bônus #5: + de 200 receitas irresistíveis</li>
+                    <li class="flex items-start"><span class="list-check mr-3 text-2xl">✓</span>Bônus #6: Grupo VIP</li>
+                    <li class="flex items-start"><span class="list-check mr-3 text-2xl">✓</span>Bônus #7: Suporte especializado</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Garantia Incondicional -->
+    <section class="py-16 px-4">
+        <div class="container mx-auto max-w-4xl text-center">
+            <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-8">GARANTIA <span class="text-green-500">INCONDICIONAL</span></h2>
+            <p class="text-xl md:text-2xl font-bold text-gray-300 mb-4">Você terá 7 dias para entrar no nosso método, testar as aulas, os treinos, os bônus e todo o material didático!</p>
+            <div class="flex flex-col md:flex-row items-center md:items-start space-y-8 md:space-y-0 md:space-x-12 max-w-2xl mx-auto">
+                <img src="https://telecurso.dicasproseucarro.com.br/wp-content/uploads/2023/01/garantia-de-7-dias-1.png" alt="[Selo de garantia de 7 dias]" class="w-full max-w-xs h-auto mb-4 md:mb-0 md:mr-8">
+                <div class="text-left">
+                    <p class="text-lg md:text-xl text-gray-400">
+                        Se durante esse período você não sentir mais energia, se o seu corpo não desinchar, se a sua barriga não desinflamar e você não sentir os resultados que viu nos depoimentos, basta enviar um e-mail para o nosso suporte e a gente devolve 100% do seu dinheiro, sem burocracia, sem perguntas e sem ressentimentos.
+                    </p>
+                </div>
+            </div>
+            <a href="https://pay.kiwify.com.br/h3d9Syl?afid=hjqolVtn" target="_blank" class="btn-primary inline-block text-white font-bold py-4 px-10 rounded-full text-lg md:text-xl uppercase tracking-wide mt-12">SIM! EU QUERO ENTRAR NO DESAFIO!</a>
+        </div>
+    </section>
+
+
+    <!-- Seção de Preço (Ancorada por id="purchase") -->
+    <section id="purchase" class="py-16 bg-black px-4 text-center">
+        <div class="container mx-auto max-w-4xl">
+            <h3 class="text-2xl md:text-3xl font-bold text-gray-300 mb-4">Tudo isso, de <s class="text-red-500">R$ 397</s> por apenas…</h3>
+            <div class="flex flex-col items-center justify-center">
+                <p class="text-5xl md:text-6xl font-extrabold text-purple-400">12X</p>
+                <p class="text-6xl md:text-8xl font-extrabold text-purple-400 leading-none">R$ 9,74</p>
+                <p class="text-2xl md:text-3xl font-bold mt-4 text-gray-300">ou <span class="text-purple-400">R$ 97</span> à vista.</p>
+            </div>
+            <a href="https://pay.kiwify.com.br/h3d9Syl?afid=hjqolVtn" target="_blank" class="btn-primary inline-block text-white font-bold py-5 px-12 rounded-full text-xl md:text-2xl uppercase tracking-wide mt-10">ENTRAR NO DESAFIO AGORA</a>
+            <p class="text-sm mt-4 text-gray-500">Mais de 30 mil mulheres já participaram do desafio.</p>
+        </div>
+    </section>
+
+    <!-- Seção da Mentora -->
+    <section class="py-16 bg-gray-900 px-4">
+        <div class="container mx-auto max-w-4xl text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-8">Conheça a sua Mentora</h2>
+            <div class="flex flex-col md:flex-row items-center md:items-start space-y-8 md:space-y-0 md:space-x-12 max-w-2xl mx-auto">
+                <img src="https://comunidademyshape.com/wp-content/uploads/2025/07/Design-sem-nome-10.png" alt="[Imagem de Anna Rosa]" class="w-48 h-48 rounded-full shadow-lg border-4 border-yellow-400 flex-shrink-0">
+                <div class="text-left">
+                    <p class="text-xl font-bold mb-2">Anna Rosa,</p>
+                    <p class="text-lg text-gray-400 mb-4">Nutricionista em Recomposição Corporal, Emagrecimento, Perda de Gordura, Ganho de Massa Magra, Performance, Modulação Intestinal, Flacidez, Celulite, Saúde e Qualidade de Vida.</p>
+                    <ul class="text-sm md:text-base space-y-2 text-gray-500">
+                        <li><span class="list-icon mr-2">●</span> Atuante na área do Health & Fitness há mais de 7 anos</li>
+                        <li><span class="list-icon mr-2">●</span> Ex-atleta da Categoria Wellness</li>
+                        <li><span class="list-icon mr-2">●</span> Fundadora do Método Shape HD, a maior comunidade de recomposição corporal do mundo</li>
+                        <li><span class="list-icon mr-2">●</span> Ensino mais de 1 milhão de pessoas todos os dias nas redes sociais.</li>
+                    </ul>
+                </div>
+            </div>
+            <a href="https://pay.kiwify.com.br/h3d9Syl?afid=hjqolVtn" target="_blank" class="btn-primary inline-block text-white font-bold py-4 px-10 rounded-full text-lg md:text-xl uppercase tracking-wide mt-12">QUERO SECAR A BARRIGA!</a>
+        </div>
+    </section>
+
+    <!-- Seção de FAQ -->
+    <section class="py-16 bg-black px-4">
+        <div class="container mx-auto max-w-4xl">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-8 text-red-500">PERGUNTAS FREQUENTES</h2>
+            <div id="faq-container" class="space-y-4">
+                <div class="p-6 rounded-lg shadow-sm faq-question" onclick="toggleAnswer(this)">
+                    <div class="flex justify-between items-center">
+                        <span class="text-lg font-semibold">Quanto tempo de acesso eu tenho na plataforma?</span>
+                        <svg class="w-6 h-6 text-purple-400 transform transition-transform duration-300 rotate-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </div>
+                    <p class="faq-answer mt-4 text-gray-300">Você terá 30 dias de desafio mais 30 de bônus.</p>
+                </div>
+                <div class="p-6 rounded-lg shadow-sm faq-question" onclick="toggleAnswer(this)">
+                    <div class="flex justify-between items-center">
+                        <span class="text-lg font-semibold">Consigo assistir tudo no meu celular?</span>
+                        <svg class="w-6 h-6 text-purple-400 transform transition-transform duration-300 rotate-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </div>
+                    <p class="faq-answer mt-4 text-gray-300">Sim, temos um aplicativo para você ter tudo na palma da sua mão. Android ou IOS.</p>
+                </div>
+                <div class="p-6 rounded-lg shadow-sm faq-question" onclick="toggleAnswer(this)">
+                    <div class="flex justify-between items-center">
+                        <span class="text-lg font-semibold">Serve para quem não treina?</span>
+                        <svg class="w-6 h-6 text-purple-400 transform transition-transform duration-300 rotate-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </div>
+                    <p class="faq-answer mt-4 text-gray-300">Serve para quem não treina e já treina. Nossas planilhas de treinos servem para mesmo que nunca treinou, criamos uma didática do Básico ao Avançado para quem quer treinar 4,5 ou até 6x na semana.</p>
+                </div>
+                <div class="p-6 rounded-lg shadow-sm faq-question" onclick="toggleAnswer(this)">
+                    <div class="flex justify-between items-center">
+                        <span class="text-lg font-semibold">Eu sou falsa magra, serve para mim?</span>
+                        <svg class="w-6 h-6 text-purple-400 transform transition-transform duration-300 rotate-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </div>
+                    <p class="faq-answer mt-4 text-gray-300">Com toda certeza, temos aulas que entraram como falsas magras e hoje estão totalmente fora da antiga realidade delas.</p>
+                </div>
+                <div class="p-6 rounded-lg shadow-sm faq-question" onclick="toggleAnswer(this)">
+                    <div class="flex justify-between items-center">
+                        <span class="text-lg font-semibold">Sou lactante, serve para mim?</span>
+                        <svg class="w-6 h-6 text-purple-400 transform transition-transform duration-300 rotate-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </div>
+                    <p class="faq-answer mt-4 text-gray-300">Sim, atendemos mamães que estão no período pós-parto e lactantes.</p>
+                </div>
+                <div class="p-6 rounded-lg shadow-sm faq-question" onclick="toggleAnswer(this)">
+                    <div class="flex justify-between items-center">
+                        <span class="text-lg font-semibold">Moro fora do Brasil, consigo acessar?</span>
+                        <svg class="w-6 h-6 text-purple-400 transform transition-transform duration-300 rotate-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </div>
+                    <p class="faq-answer mt-4 text-gray-300">Sim, nossa plataforma e nossa comunidade é internacional.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="bg-black text-gray-500 py-8 text-center px-4">
+        <p class="text-sm">&copy; 2025 Anna Rosa - Todos os Direitos Reservados</p>
+    </footer>
+
+    <!-- Script para o Temporizador e FAQ -->
+    <script>
+        // Script para o FAQ
+        function toggleAnswer(element) {
+            const answer = element.querySelector('.faq-answer');
+            const icon = element.querySelector('svg');
+            
+            // Fecha todas as outras respostas abertas
+            document.querySelectorAll('.faq-answer.show').forEach(openAnswer => {
+                if (openAnswer !== answer) {
+                    openAnswer.classList.remove('show');
+                    openAnswer.closest('.faq-question').querySelector('svg').classList.remove('rotate-180');
+                }
+            });
+
+            // Alterna a resposta atual
+            answer.classList.toggle('show');
+            icon.classList.toggle('rotate-180');
+        }
+    </script>
+</body>
+</html>
